@@ -1,4 +1,4 @@
-# Prabal Pratap Singh (ZeroX)
+# Prabal Pratap Singh
 
 **I build Uniswap v4 LP automation and AI agents that manage onchain liquidity.**
 Building [CopyPool](https://copypools.com) and [Testimonia](https://testimonia.xyz). 6+ years of full-stack Web3. 10× hackathon winner.
