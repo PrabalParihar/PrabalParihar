@@ -27,7 +27,6 @@ Building [CopyPool](https://copypools.com) and [Testimonia](https://testimonia.x
 | [Oxc / oxc-node](https://github.com/oxc-project/oxc-node) | [#947](https://github.com/oxc-project/oxc-node/pull/947) | `require("@oxc-node/core/register")` now works from CommonJS instead of failing, so CJS projects can load the oxc-node register hook. |
 
 
-
 ## Selected open source
 
 | Project | What it is |
