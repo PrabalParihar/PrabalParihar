@@ -23,7 +23,8 @@ Building [CopyPool](https://copypools.com) and [Testimonia](https://testimonia.x
 | [LiteLLM](https://github.com/BerriAI/litellm) | [#48393](https://github.com/BerriAI/litellm/pull/48393) | Self-hosted vLLM chat responses now keep vLLM's stop_reason and token_ids on each choice and stream chunk instead of hiding them in a side field. |
 | [Turso](https://github.com/tursodatabase/turso) | [#11913](https://github.com/tursodatabase/turso/pull/11913) | Renaming a table no longer renames another table's auto-index when their names share a prefix, which used to leave a database SQLite refused to open. |
 | [Turso](https://github.com/tursodatabase/turso) | [#12236](https://github.com/tursodatabase/turso/pull/12236) | `ALTER TABLE ... RENAME COLUMN` no longer fails with "trigger table not found" when a TEMP trigger exists on a main table. |
-| [Better Auth](https://github.com/better-auth/better-auth) | [#12744](https://github.com/better-auth/better-auth/pull/12744) (landed from [#11964](https://github.com/better-auth/better-auth/pull/11964)) | The client_id metadata document flow now checks the URL policy before it spends the fetch budget, and re-checks it for every caller. |
+| [Better Auth](https://github.com/better-auth/better-auth) | [#12744](https://github.com/better-auth/better-auth/pull/12744) (landed from [#11964](https://github.com/better-auth/better-auth/pull/11964)) 
+| [Oxc / oxc-node](https://github.com/oxc-project/oxc-node) | [#947](https://github.com/oxc-project/oxc-node/pull/947) | `require("@oxc-node/core/register")` now works from CommonJS instead of failing, so CJS projects can load the oxc-node register hook. || The client_id metadata document flow now checks the URL policy before it spends the fetch budget, and re-checks it for every caller. |
 
 
 ## Selected open source
