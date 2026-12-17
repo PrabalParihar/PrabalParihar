@@ -25,6 +25,7 @@ Building [CopyPool](https://copypools.com) and [Testimonia](https://testimonia.x
 | [Turso](https://github.com/tursodatabase/turso) | [#12236](https://github.com/tursodatabase/turso/pull/12236) | `ALTER TABLE ... RENAME COLUMN` no longer fails with "trigger table not found" when a TEMP trigger exists on a main table. |
 | [Better Auth](https://github.com/better-auth/better-auth) | [#12744](https://github.com/better-auth/better-auth/pull/12744) (landed from [#11964](https://github.com/better-auth/better-auth/pull/11964)) | The client_id metadata document flow now checks the URL policy before it spends the fetch budget, and re-checks it for every caller. |
 | [Oxc / oxc-node](https://github.com/oxc-project/oxc-node) | [#947](https://github.com/oxc-project/oxc-node/pull/947) | `require("@oxc-node/core/register")` now works from CommonJS instead of failing, so CJS projects can load the oxc-node register hook. |
+| [Comet / Opik](https://github.com/comet-ml/opik) | [#9883](https://github.com/comet-ml/opik/pull/9883) | TypeScript LLM-judge parsers now reject blank strings and array scores instead of coercing them with `Number()`. |
 
 
 ## Selected open source
